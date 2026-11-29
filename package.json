@@ -17,7 +17,7 @@
     "typecheck": "npm run typecheck --workspaces --if-present"
   },
   "devDependencies": {
-    "@eslint/js": "^9.39.1",
+    "@eslint/js": "^10.0.1",
     "eslint": "^9.39.1",
     "typescript": "^7.0.2",
     "vitest": "^4.0.8",
